@@ -23,7 +23,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 API = "http://127.0.0.1:8000"
 SAMPLE_ZH = ROOT / "samples" / "sample_zh.wav"
-LONG_AUDIO = ROOT / "data" / "test_assets" / "long_demo.wav"
+LONG_AUDIO = ROOT / "samples" / "long_demo.wav"
 
 
 def get(path: str, **kw):

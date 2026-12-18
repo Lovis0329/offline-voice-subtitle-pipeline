@@ -91,7 +91,7 @@ WebUI 预览（上传音频、集中设置转写参数，查看任务进度并�
 ## 目录结构
 
 ```text
-voice/
+offline-voice-subtitle-pipeline/
 ├── app/                    # 核心代码
 │   ├── config.py           # 配置 dataclass（支持 VOICE_* 环境变量覆盖）
 │   ├── audio.py            # ffmpeg / ffprobe 预处理与 16k WAV 读写
@@ -121,13 +121,13 @@ voice/
 │   └── screenshots/        # README 界面截图（webui.png）
 ├── scripts/
 │   ├── download_models.py  # 下载 faster-whisper 模型到 models/（ModelScope，分块 + sha256）
-│   └── e2e_api_test.py     # API 端到端测试：上传→取消→续传→下载
+│   └── e2e_api_test.py     # API 端到端测试：上传→取消→续传→下载（需先启动后端）
 ├── tests/
 │   ├── test_core.py        # 27 项单元测试（字幕导出/空输出与中英混排切分、checkpoint、翻译解析与可用性、任务复用/删除、API 守卫与恢复、模型 LRU 缓存、hotwords、预处理、原子写重试等）
 │   ├── test_metrics.py     # 9 项指标测试（中文归一化/繁转简/数字折算、CER、WER）
 │   ├── test_vad.py         # 6 项 VAD 测试（能量谷底切块、VAD 漏检回退、静音/短音频不回退）
 │   └── test_degradations.py # 5 项退化函数测试（SNR 精度、确定性、电话窄带带宽等）
-├── samples/                # 示例音频（sample_zh.wav / sample_en.wav）
+├── samples/                # 示例音频（sample_zh.wav / sample_en.wav / long_demo.wav）
 ├── run_app.py              # 一键同时启动后端与前端（就绪后自动打开浏览器）
 ├── start.bat               # Windows 双击一键启动（检查 .venv / ffmpeg 后调用 run_app.py）
 ├── requirements.txt        # 直接依赖（固定版本）
@@ -260,8 +260,10 @@ curl.exe -o bilingual.srt http://127.0.0.1:8000/api/jobs/<job_id>/download/bilin
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q            # 47 项单元测试（核心模块 + 评测指标 + VAD 回退 + 退化函数）
-.\.venv\Scripts\python.exe scripts\e2e_api_test.py # API 端到端（会自己起停 uvicorn）
+.\.venv\Scripts\python.exe scripts\e2e_api_test.py # API 端到端（需先启动后端，默认访问 http://127.0.0.1:8000）
 ```
+
+> 运行 `scripts/e2e_api_test.py` 前，请先在另一个终端启动后端（见上方「分开启动」的 uvicorn 命令）；脚本会读取 `samples/long_demo.wav` 验证长音频取消→断点续传→下载，缺少该文件时会跳过取消/续传部分。
 
 ## 输出产物
 
