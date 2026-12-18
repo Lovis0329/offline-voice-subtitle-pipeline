@@ -1,0 +1,120 @@
+{"id": "minds14_zh_0000", "ref": "我想要查询我的账户余额", "hyp": "我想要查询我的账户余额", "duration_s": 5.12, "elapsed_s": 0.907, "detected_language": "zh", "language_prob": 0.994}
+{"id": "minds14_zh_0001", "ref": "你好我想查询我的账户余额显示我的账户余额请帮我查看我的账户余额", "hyp": "你好,我想查询我的账户预额 显示我的账户预额 请帮我查询我的账户预额", "duration_s": 6.83, "elapsed_s": 0.708, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0002", "ref": "显示我的账户余额", "hyp": "显示我的账户姨儿", "duration_s": 4.61, "elapsed_s": 0.594, "detected_language": "zh", "language_prob": 0.951}
+{"id": "minds14_zh_0003", "ref": "账户余额", "hyp": "照顾鱼俄", "duration_s": 2.82, "elapsed_s": 0.588, "detected_language": "zh", "language_prob": 0.786}
+{"id": "minds14_zh_0004", "ref": "你好我想询问一下我的账户余额要怎么看从app上", "hyp": "你好我想询问一下我的账户余额要怎么看从APP上", "duration_s": 6.66, "elapsed_s": 0.656, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0005", "ref": "您好请问我的账户余额是多少", "hyp": "您好,请问我的账户余额是多少?", "duration_s": 4.64, "elapsed_s": 0.658, "detected_language": "zh", "language_prob": 0.98}
+{"id": "minds14_zh_0006", "ref": "想知道我的账户余额我的常用账户的余额想怎么显示我的账户存款", "hyp": "想要知道我的账户余额 我的常用账户的余额 想怎么显示我的账户存款", "duration_s": 17.32, "elapsed_s": 0.702, "detected_language": "zh", "language_prob": 0.963}
+{"id": "minds14_zh_0007", "ref": "你好请您请您能帮我查一下我现在账户的余额吗我手机上的app不能使用我想你在打电话来查询一下目前账户的余额有多少", "hyp": "您好,请您能帮我查一下我现在账户的余额吗? 我手机账的APP不能使用,我想自己打电话来查询一下,目前账户的余额有多少。谢谢。", "duration_s": 17.15, "elapsed_s": 0.882, "detected_language": "zh", "language_prob": 0.994}
+{"id": "minds14_zh_0008", "ref": "我想查一下我银行账户有什么", "hyp": "互相查询那天窝领脑账户的音乐手车", "duration_s": 5.8, "elapsed_s": 0.658, "detected_language": "zh", "language_prob": 0.974}
+{"id": "minds14_zh_0009", "ref": "显示我的账户余额", "hyp": "顯示我的帳戶餘額", "duration_s": 3.16, "elapsed_s": 0.584, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0010", "ref": "我想开一个联名账户", "hyp": "我想開一個聯名帳戶", "duration_s": 4.78, "elapsed_s": 0.613, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0011", "ref": "你好我想要设置明早付请我可以用我的办理的账户再增设一个联名账户吗", "hyp": "你好,我想要设置联名账户,请问我可以用我的办理的账户再增设一个联名账户吗? 联名账户的设置应该在App的哪一个,要怎么在App设置联名账户?", "duration_s": 21.93, "elapsed_s": 0.922, "detected_language": "zh", "language_prob": 0.993}
+{"id": "minds14_zh_0012", "ref": "你好我想开一个联名户口", "hyp": "你好,我想开一个联名户口。", "duration_s": 5.89, "elapsed_s": 0.611, "detected_language": "zh", "language_prob": 0.871}
+{"id": "minds14_zh_0013", "ref": "你好我想咨询一下关于如何设计一个联名账户信息我想为我的伴侣是该是一个相互应该怎么操作谢谢", "hyp": "你好,我想咨询一下关于如何设计一个联名账户 就是我想为我的伴侣开设一个账户 应该怎么操作,谢谢", "duration_s": 13.82, "elapsed_s": 0.821, "detected_language": "zh", "language_prob": 0.993}
+{"id": "minds14_zh_0014", "ref": "你好我想还是一个联名户口请问这个人民币账户可以对应用程序的进行", "hyp": "您好,我想拍摄一个联名户口 请问这个联名账户可以在应用程式的哪个位置进行?", "duration_s": 12.2, "elapsed_s": 0.721, "detected_language": "zh", "language_prob": 0.988}
+{"id": "minds14_zh_0015", "ref": "如何设计联名账户", "hyp": "江湖如何四季林明江湖", "duration_s": 7.94, "elapsed_s": 0.593, "detected_language": "zh", "language_prob": 0.943}
+{"id": "minds14_zh_0016", "ref": "请帮我开设一个联名账户可以吗谢谢", "hyp": "请帮我开设一个联名账户可以吗 谢谢", "duration_s": 4.69, "elapsed_s": 0.655, "detected_language": "zh", "language_prob": 0.993}
+{"id": "minds14_zh_0017", "ref": "你好我想和我太太一起开设一个联名账号如果能开的话这个联名账户开好之后我在手机那个上面怎么查询一相关信息呢谢谢", "hyp": "你好,我想和我太太一起开设一个联名账号。 如果能开的话,这个联名账号开好之后, 我在手机APP上面怎么查询相关信息呢? 谢谢。", "duration_s": 19.88, "elapsed_s": 0.847, "detected_language": "zh", "language_prob": 0.989}
+{"id": "minds14_zh_0018", "ref": "你好我想请问一下怎样设置联名帐户我的先生他已经和你们有有一个账户了可以把我的名字也加进去吗另外可以在这个App里面就可以申请吗", "hyp": "你好,我想请问一下怎样设置联名账户 我的先生他已经和你们有一个账户了 可以把我的名字也加进去吗 另外可以在这个app里面就可以申请吗", "duration_s": 16.64, "elapsed_s": 0.815, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0019", "ref": "更改地址", "hyp": "更改地址", "duration_s": 3.58, "elapsed_s": 0.557, "detected_language": "zh", "language_prob": 0.936}
+{"id": "minds14_zh_0020", "ref": "你好我想更改我的地址谢谢", "hyp": "你好,我想更改我的地址,谢谢", "duration_s": 5.63, "elapsed_s": 0.627, "detected_language": "zh", "language_prob": 0.99}
+{"id": "minds14_zh_0021", "ref": "我的肚子我想要更改我的住址", "hyp": "我的柱子 我想要更改我的柱子", "duration_s": 5.97, "elapsed_s": 0.631, "detected_language": "zh", "language_prob": 0.991}
+{"id": "minds14_zh_0022", "ref": "你好我需要更改我的地址", "hyp": "您好,我需要更改我的地址", "duration_s": 4.1, "elapsed_s": 0.64, "detected_language": "zh", "language_prob": 0.964}
+{"id": "minds14_zh_0023", "ref": "我想更改我的地址", "hyp": "我想更改我的地址", "duration_s": 3.24, "elapsed_s": 0.573, "detected_language": "zh", "language_prob": 0.95}
+{"id": "minds14_zh_0024", "ref": "我想更改地址", "hyp": "我想更改地址", "duration_s": 2.82, "elapsed_s": 0.55, "detected_language": "zh", "language_prob": 0.991}
+{"id": "minds14_zh_0025", "ref": "我想更改我的地址", "hyp": "我想更改我的地址", "duration_s": 4.27, "elapsed_s": 0.583, "detected_language": "zh", "language_prob": 0.97}
+{"id": "minds14_zh_0026", "ref": "我想更改我的地址", "hyp": "我想更改我的地址。", "duration_s": 3.93, "elapsed_s": 0.613, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0027", "ref": "你好我想更改我的地址谢谢", "hyp": "你好,我想更改我的地址,谢谢。", "duration_s": 5.46, "elapsed_s": 0.65, "detected_language": "zh", "language_prob": 0.995}
+{"id": "minds14_zh_0028", "ref": "pay attention to my address", "hyp": "I want to change my address.", "duration_s": 3.16, "elapsed_s": 0.553, "detected_language": "en", "language_prob": 0.999}
+{"id": "minds14_zh_0029", "ref": "我想知道我的卡提款限额是多少我能够如何提交我的卡卡的提款限额和最高额度是多少我可以一次性提取多少钱", "hyp": "我想知道我的卡提款限额是多少 我能够如何增加我的卡的提款限额 我最高额度是多少 我可以一次性提取多少钱", "duration_s": 15.87, "elapsed_s": 0.772, "detected_language": "zh", "language_prob": 0.993}
+{"id": "minds14_zh_0030", "ref": "我在自动取款机上的限额是多少", "hyp": "我在自动取款机上的限量是多少", "duration_s": 4.01, "elapsed_s": 0.615, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0031", "ref": "我在自动取款机上一次性能取多少钱谢谢", "hyp": "我在自动取款机上一次性能取多少钱 谢谢", "duration_s": 6.87, "elapsed_s": 0.654, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0032", "ref": "请问我想从自动柜员机取钱挣该是多少钱我可以提取钱吗", "hyp": "請問我想從自動劇員提取錢,這應該是多少錢?我可以提取錢嗎?", "duration_s": 14.76, "elapsed_s": 0.647, "detected_language": "zh", "language_prob": 0.992}
+{"id": "minds14_zh_0033", "ref": "我在自动取款机上的限额是多少我可以增加在自动提款机上的提款限额吗多可以提取多少钱", "hyp": "我在自动提款机上的限额是多少 我可以增加在自动提款机上的提款限额吗 我可以提取多少钱", "duration_s": 9.9, "elapsed_s": 0.778, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0034", "ref": "你好请问我可以在加载自动提款机上的提款限额吗", "hyp": "你好,请问我可以增加在自动提款机上的提款限额吗?", "duration_s": 6.83, "elapsed_s": 0.659, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0035", "ref": "请问我在自动取款机上可以提取的最大的金额是多少", "hyp": "请问我在自动取款机上可以提取的最大的金额是多少", "duration_s": 6.59, "elapsed_s": 0.643, "detected_language": "zh", "language_prob": 0.99}
+{"id": "minds14_zh_0036", "ref": "你好我想咨询一下就是在自动取款机上提取的最大限额是多少我能不能就是增加这个项目谢谢", "hyp": "您好,我想咨询一下就是在自动取款机上提取的最大限额是多少 我能不能就是增加这个限额 谢谢", "duration_s": 14.59, "elapsed_s": 0.765, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0037", "ref": "自动提款机的提款上限是多少", "hyp": "自動提款機的提款上限是多少", "duration_s": 5.89, "elapsed_s": 0.595, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0038", "ref": "请问我可以从ATM取最多多少钱", "hyp": "請問我可以從ATM取最多多少錢?", "duration_s": 6.06, "elapsed_s": 0.598, "detected_language": "zh", "language_prob": 0.992}
+{"id": "minds14_zh_0039", "ref": "从我的帐号上午最多可以拿多少钱谢谢", "hyp": "从我的账号上我最多可以拿多少钱 谢谢", "duration_s": 5.48, "elapsed_s": 0.645, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0040", "ref": "Hello你好我在这边呢我有一张银行的卡我现在要出国我想知道这张卡出国以后是不是也可以用谢谢", "hyp": "哈喽 你好 我在這邊呢 我有一張銀行的卡 我現在要出國 我想知道這張卡出國以後是不是也可以用 謝謝", "duration_s": 13.57, "elapsed_s": 0.803, "detected_language": "zh", "language_prob": 0.984}
+{"id": "minds14_zh_0041", "ref": "我在国外需要我的卡在美国是我可以付钱吗", "hyp": "我在国外需要我的卡,在美国是我可以付钱吗? 是的,我要休假几个星期,想问我是否必须做任何事情。", "duration_s": 24.83, "elapsed_s": 0.755, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0042", "ref": "你好我想知道我的卡在国外能用吗", "hyp": "您好,我想知道我的卡在国外能用吗?", "duration_s": 3.93, "elapsed_s": 0.61, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0043", "ref": "这张卡能在国外用吗", "hyp": "这张卡能在国外用吗", "duration_s": 4.69, "elapsed_s": 0.591, "detected_language": "zh", "language_prob": 0.999}
+{"id": "minds14_zh_0044", "ref": "我在国外可以用这个卡吗", "hyp": "我在國外可以用這個卡嗎?", "duration_s": 4.01, "elapsed_s": 0.595, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0045", "ref": "Hi你好我想了解一下我现在用的这个信用卡我可以在国外使用我现在信用卡吗这样我现在如果想去美国的话我可以用这个信用卡付钱吗", "hyp": "嗨,你好,我想了解一下我现在用的信用卡 我可以在国外使用我现在的信用卡吗? 像我现在如果想去美国的话,我可以用这个信用卡来付钱吗?", "duration_s": 20.82, "elapsed_s": 0.854, "detected_language": "zh", "language_prob": 0.995}
+{"id": "minds14_zh_0046", "ref": "还没你好我过几个星期要去加拿大想问我是否必须做任何事情", "hyp": "嗨,你好,我过几个星期要去加拿大,想问我是否必须做任何事情?", "duration_s": 11.86, "elapsed_s": 0.71, "detected_language": "zh", "language_prob": 0.887}
+{"id": "minds14_zh_0047", "ref": "我早就会非但国外然后我现在有一张广义的一张卡我想知道我在国外可以用它来支付吗需不需要什么手续费和需要不需不需要激活设备的", "hyp": "我下周会飞一趟国外 然后我现在有一张国内的银行卡 我想知道我在国外可以用它来支付吗 需不需要什么手续费和需不需要激活之类的", "duration_s": 15.45, "elapsed_s": 0.854, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0048", "ref": "我在国外的时候可能可以用这个卡吗", "hyp": "我在國外的時候可能可以用這個卡嗎?", "duration_s": 4.61, "elapsed_s": 0.606, "detected_language": "zh", "language_prob": 0.993}
+{"id": "minds14_zh_0049", "ref": "我希望我需要在国用我的信用卡", "hyp": "感谢观看", "duration_s": 31.15, "elapsed_s": 1.071, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0050", "ref": "你好我想出一个我的信用卡的账单你可以帮我吗谢谢", "hyp": "你好,我想付一个我的信用卡的账单,你可以帮我吗?谢谢。", "duration_s": 6.06, "elapsed_s": 0.649, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0051", "ref": "你好我那个信用卡最新一期的账单马上要到期了我现在想要进行还款支付我该怎么操作呢有哪几种方式可以让我完全上班的直播谢谢", "hyp": "", "duration_s": 18.69, "elapsed_s": 0.856, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0052", "ref": "我的信用卡账单到期了我需要付账", "hyp": "我的信用卡账单到期了,我需要付账。", "duration_s": 5.48, "elapsed_s": 0.625, "detected_language": "zh", "language_prob": 0.973}
+{"id": "minds14_zh_0053", "ref": "嗨你好我想要付我这个这个月的信用卡账单", "hyp": "嗨,你好,我想要付我这个月的信用卡账单,谢谢", "duration_s": 9.81, "elapsed_s": 0.684, "detected_language": "zh", "language_prob": 0.994}
+{"id": "minds14_zh_0054", "ref": "你好我想把我的账单", "hyp": "你好,我想付我的帐单", "duration_s": 4.78, "elapsed_s": 0.59, "detected_language": "zh", "language_prob": 0.917}
+{"id": "minds14_zh_0055", "ref": "我的网路银行没办法正常运作", "hyp": "我的网络银行没办法正常运作", "duration_s": 5.29, "elapsed_s": 0.639, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0056", "ref": "我正在使用银行服务在手机上那个应用运行的应用程序不工作无法访问我的账户", "hyp": "我正在使用银行服务,在手机上,你银行的应用程序不工作,我无法访问我的账户。", "duration_s": 18.35, "elapsed_s": 0.747, "detected_language": "zh", "language_prob": 0.979}
+{"id": "minds14_zh_0057", "ref": "应该用无法加载该应用程序不会加载我的心脏不得他说应该用正在接受无服务现在我无法访问我的城堡", "hyp": "应该用无法加带该应用程序不会加带我的新账户语额 他说应该用正在接受服务 现在我无法翻问我的程库", "duration_s": 20.74, "elapsed_s": 0.811, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0058", "ref": "你好这个我的应用程序就是这个App在手机上的可能有一点问题因为他总是说上面显示应用无法加载然后就说没有办法加载我的账户余额请问这个要怎么处理谢谢", "hyp": "你好,这个我的应用程序就是这个app在手机上的可能有一点问题,因为它总是说上面显示应用无法加载,然后就说没有办法加载我的账户余额,请问这个要怎么处理,谢谢。", "duration_s": 19.88, "elapsed_s": 0.821, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0059", "ref": "你好请冻结我的卡", "hyp": "你好,请冻结我的卡", "duration_s": 2.9, "elapsed_s": 0.603, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0060", "ref": "我想关闭我的账户谢谢", "hyp": "我想关闭我的账户 谢谢", "duration_s": 5.29, "elapsed_s": 0.678, "detected_language": "zh", "language_prob": 0.954}
+{"id": "minds14_zh_0061", "ref": "我的卡丢了请你们冻结我的卡", "hyp": "我的卡丢了,请你们冻结我的卡。", "duration_s": 4.78, "elapsed_s": 0.623, "detected_language": "zh", "language_prob": 0.968}
+{"id": "minds14_zh_0062", "ref": "请取消我所有的交易", "hyp": "请取消我所有的交易", "duration_s": 3.5, "elapsed_s": 0.587, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0063", "ref": "你好我想把这些现金存入我的账户请问哪里可以存款", "hyp": "嗨,你好,我想把这些现金存入我的账户,请问哪里可以存款?谢谢", "duration_s": 8.87, "elapsed_s": 0.685, "detected_language": "zh", "language_prob": 0.986}
+{"id": "minds14_zh_0064", "ref": "我可以在这里存钱吗", "hyp": "我可以在這裏傳遣嗎?", "duration_s": 4.1, "elapsed_s": 0.634, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0065", "ref": "我想将钱存入我的账户我可以在哪里存款", "hyp": "我想将钱存入我的账户 我可以在哪里存款", "duration_s": 5.8, "elapsed_s": 0.639, "detected_language": "zh", "language_prob": 0.994}
+{"id": "minds14_zh_0066", "ref": "customers and I want to put money in my card Can you help me to put it in my account Thank you", "hyp": "Good afternoon. I want to put this money in my account. Can you help me to put it in my account? Thank you.", "duration_s": 16.47, "elapsed_s": 0.716, "detected_language": "en", "language_prob": 0.983}
+{"id": "minds14_zh_0067", "ref": "你能够把这笔钱存入吗我应该如何把钱转入我的账户我要如何不可以在哪里把钱存入我的账户", "hyp": "我能够把这笔钱存入吗 我应该如何把钱转入我的账户 我要如何 我可以在哪里把钱存入我的账户", "duration_s": 16.13, "elapsed_s": 0.794, "detected_language": "zh", "language_prob": 0.994}
+{"id": "minds14_zh_0068", "ref": "请问我可以在哪里办理存款业务谢谢", "hyp": "请问我可以在哪里办理存款业务 谢谢", "duration_s": 6.32, "elapsed_s": 0.668, "detected_language": "zh", "language_prob": 0.995}
+{"id": "minds14_zh_0069", "ref": "请问如何将这款收入肯定有的账户那我可以带来存款", "hyp": "请问如何将这款收入转变我的账户呢? 我可以在哪里存款呢?", "duration_s": 9.73, "elapsed_s": 0.736, "detected_language": "zh", "language_prob": 0.995}
+{"id": "minds14_zh_0070", "ref": "如何将款项转入账户", "hyp": "如何将款项转入账户", "duration_s": 3.5, "elapsed_s": 0.595, "detected_language": "zh", "language_prob": 0.999}
+{"id": "minds14_zh_0071", "ref": "如何存钱进我的户口", "hyp": "如何存钱进我的户口", "duration_s": 4.35, "elapsed_s": 0.618, "detected_language": "zh", "language_prob": 0.993}
+{"id": "minds14_zh_0072", "ref": "我可以存钱吗如何将款项转入账户我可以在哪里同款", "hyp": "我可以存钱吗?如何将款项转入账户?我可以在哪里存款?", "duration_s": 8.7, "elapsed_s": 0.734, "detected_language": "zh", "language_prob": 0.98}
+{"id": "minds14_zh_0073", "ref": "你好我想退还直接付款", "hyp": "您好,我想退还直接付款", "duration_s": 5.29, "elapsed_s": 0.629, "detected_language": "zh", "language_prob": 0.985}
+{"id": "minds14_zh_0074", "ref": "请告诉我我的直接付款", "hyp": "请告诉我我的直接付款", "duration_s": 4.09, "elapsed_s": 0.636, "detected_language": "zh", "language_prob": 0.987}
+{"id": "minds14_zh_0075", "ref": "我想询问有关系接付款的问题", "hyp": "我想询问有关直接付款的问题", "duration_s": 3.93, "elapsed_s": 0.639, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0076", "ref": "你好我有一个问题想请教你我对于这个直接付款的有一些问题所以我想要我想要请教一下这个我应该要进行什么手续可以完成这个直接付款谢谢", "hyp": "你好,我有一个问题想要请教你,我对于这个直接付款有一些问题,所以我想要请教一下这个,我应该要进行什么手续,可以完成这个直接付款,谢谢。", "duration_s": 15.96, "elapsed_s": 0.784, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0077", "ref": "请问一下告诉你可以告诉我一些直接付款的一些程序吗并且我还有几笔款我想要退还这个直接付款", "hyp": "请问一下 你可以告诉我一些直接付款的一些程序吗 并且我还有几笔款 我想要退还这个直接付款", "duration_s": 12.12, "elapsed_s": 0.767, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0078", "ref": "告诉我我最近的一笔直接付款", "hyp": "告诉我我最近的一笔直接付款", "duration_s": 4.44, "elapsed_s": 0.633, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0079", "ref": "要请你告诉我怎么样能够直接付款谢谢", "hyp": "你好 请你告诉我怎么样能够直接付款 谢谢", "duration_s": 5.76, "elapsed_s": 0.65, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0080", "ref": "可以告诉我怎么样才能把我的直接付款退还回来了", "hyp": "可以告诉我怎么样才能把我的直接付款退款回来吗", "duration_s": 7.71, "elapsed_s": 0.633, "detected_language": "zh", "language_prob": 0.992}
+{"id": "minds14_zh_0081", "ref": "你好请告诉我怎么样直接付款", "hyp": "你好,请告诉我怎么样直接付款 或者我怎么样可以撤回我的直接付款 谢谢", "duration_s": 15.7, "elapsed_s": 0.724, "detected_language": "zh", "language_prob": 0.994}
+{"id": "minds14_zh_0082", "ref": "你好请告诉我的卡的直接付款我想醉还直接付款", "hyp": "请告诉我德卡的直接付款 我想退还直接付款", "duration_s": 7.85, "elapsed_s": 0.686, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0083", "ref": "你好我想查看一下我最新的交易记录", "hyp": "你好,我想查看一下我最新的交易记录", "duration_s": 5.46, "elapsed_s": 0.63, "detected_language": "zh", "language_prob": 0.992}
+{"id": "minds14_zh_0084", "ref": "显示我的最新教育", "hyp": "显示我的最新交易 有一笔我不知道的付款 是的 我知道付款了", "duration_s": 18.35, "elapsed_s": 0.722, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0085", "ref": "有一笔我不知道的付款", "hyp": "有一笔我不知道的付款", "duration_s": 4.27, "elapsed_s": 0.58, "detected_language": "zh", "language_prob": 0.992}
+{"id": "minds14_zh_0086", "ref": "我想要查询一下上一笔交易", "hyp": "我想要查询一下上一笔交易", "duration_s": 5.97, "elapsed_s": 0.635, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0087", "ref": "我有一笔不知道的付款", "hyp": "我有一笔不知道的付款", "duration_s": 2.39, "elapsed_s": 0.62, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0088", "ref": "你好我想查询一笔我的付款谢谢", "hyp": "你好,我想查询一笔我的付款,谢谢", "duration_s": 7.34, "elapsed_s": 0.666, "detected_language": "zh", "language_prob": 0.987}
+{"id": "minds14_zh_0089", "ref": "查询我的最近一笔交易", "hyp": "查询我的最近一笔交易", "duration_s": 3.58, "elapsed_s": 0.598, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0090", "ref": "你好我有我现在有一点不知道付款显示的是最新一期", "hyp": "你好,我现在有一笔不需要付款 想试的是我对新的交易", "duration_s": 8.87, "elapsed_s": 0.717, "detected_language": "zh", "language_prob": 0.952}
+{"id": "minds14_zh_0091", "ref": "你好我想查询一下最近的一笔付款是什么时候谢谢", "hyp": "你好,我想查询一下最近的一笔付款是什么时候。谢谢。", "duration_s": 7.42, "elapsed_s": 0.636, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0092", "ref": "付款记录", "hyp": "付款记录", "duration_s": 2.99, "elapsed_s": 0.573, "detected_language": "zh", "language_prob": 0.927}
+{"id": "minds14_zh_0093", "ref": "我正在支付一笔大的金额银行说会向我发送确认码但我没有收到", "hyp": "我正在支付一笔大的金额,银行说会向我发送确认码,但我没有收到。", "duration_s": 8.45, "elapsed_s": 0.687, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0094", "ref": "无需要在线支付一笔巨额款项然后我收到了短信我不知道要怎么继续使用这些短信我应该继续做什么", "hyp": "我需要再限制付一笔 巨额款项 然后我收到了短信 我不知道要怎么继续使用这些短信 我应该继续做什么", "duration_s": 19.8, "elapsed_s": 0.834, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0095", "ref": "我收到一条带有代码的短信不知道该怎么办", "hyp": "我收到一条带有代码的短信 不知道该怎么办", "duration_s": 7.25, "elapsed_s": 0.673, "detected_language": "zh", "language_prob": 0.99}
+{"id": "minds14_zh_0096", "ref": "我正在尝试在线支付一笔大的开销但是我收到一个短信代码我不知道这些有付款大码的消息应该怎么做我是应该不管他呢还是说继续进行我的", "hyp": "我正在尝试在线支付一笔大的款项 但是我收到了一个短信代码 我不知道这些有付款代码的消息应该怎么做 我是应该不管它呢还是说继续进行我的付款", "duration_s": 20.91, "elapsed_s": 0.913, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0097", "ref": "我正在尝试在线支付一笔大笔款项并说我收到确认码的短信", "hyp": "我正在尝试在线支付一笔大笔款项,并说我收到确认码的短信。", "duration_s": 7.24, "elapsed_s": 0.744, "detected_language": "zh", "language_prob": 0.995}
+{"id": "minds14_zh_0098", "ref": "我想知道一下在使用大额支付的时候我是否需要你通过短信向我发送确认码谢谢", "hyp": "我想知道一下,在使用大额支付的时候,我是否需要你通过短信向我发送确认吗?谢谢。", "duration_s": 9.47, "elapsed_s": 0.709, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0099", "ref": "我需要申请一个新贷款但是我对这个贷款有一些相关的疑问", "hyp": "我需要申请一个新贷款,但是我对这个贷款有一些相关的疑问。", "duration_s": 8.36, "elapsed_s": 0.715, "detected_language": "zh", "language_prob": 0.964}
+{"id": "minds14_zh_0100", "ref": "我对现有的商业贷款政策有疑问我想请求新的商业贷款", "hyp": "我对现有的商业贷款政策有疑问 我想请求新的商业贷款", "duration_s": 6.32, "elapsed_s": 0.744, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0101", "ref": "你好我现在正在做商业贷款然后我对这个商业贷款能有一些就是一问有些不懂的地方这种新的贷款让您能不能就是给我详细介绍一下就是这种情况然后能不能帮我回答下我的这些疑问问题", "hyp": "你好,我现在正在做商业贷款,然后我对这个商业贷款呢,有一些就是疑问,有些不懂的地方 这种新的贷款呢,您能不能就是给我详细介绍一下就是这种情况,然后能不能帮我回答一下我的这些疑问和问题", "duration_s": 20.48, "elapsed_s": 0.94, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0102", "ref": "你好想咨询销商业贷款要怎么操作我之前没有贷款的经验想问一下怎么样的皮现有的和新的商业贷款谢谢", "hyp": "你好 想咨询一下商业贷款要怎么操作 我之前没有贷款的经验 想问一下怎么样带一批现有的或新的商业贷款 谢谢", "duration_s": 14.42, "elapsed_s": 0.877, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0103", "ref": "我想咨询一下怎么样可以申请商业贷款谢谢", "hyp": "我想咨询一下怎么样可以申请商业贷款 谢谢", "duration_s": 9.47, "elapsed_s": 0.669, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0104", "ref": "我想要询问贷款方面的问题", "hyp": "我想要询问贷款方面的问题", "duration_s": 4.27, "elapsed_s": 0.618, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0105", "ref": "你好我今天打电话给你关于现有贷款的问题", "hyp": "你好,我今天打電話給你關於現有貸款的問題。", "duration_s": 7.08, "elapsed_s": 0.633, "detected_language": "zh", "language_prob": 0.996}
+{"id": "minds14_zh_0106", "ref": "你好我想咨询一下关于商业贷款的事项我们银行有没有关于贷款的一些限制条件的威胁要求我想办理一些新的购房贷款请您帮介绍一下谢谢", "hyp": "您好,我想咨询一下关于商业贷款的事项,我们银行有没有关于贷款的一些限制条件和要求,我想办理一些新的购房贷款,请您帮介绍一下,谢谢。", "duration_s": 19.71, "elapsed_s": 0.88, "detected_language": "zh", "language_prob": 0.994}
+{"id": "minds14_zh_0107", "ref": "我的银行卡无法付款什么是卡的问题还是银行系统的问题谢谢", "hyp": "我的银行卡无法付款 请问是卡的问题还是银行系统的问题 谢谢", "duration_s": 7.52, "elapsed_s": 0.722, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0108", "ref": "我的卡无法使用怎么办", "hyp": "我的卡无法使用怎么办", "duration_s": 4.52, "elapsed_s": 0.595, "detected_language": "zh", "language_prob": 0.993}
+{"id": "minds14_zh_0109", "ref": "你好我打电话过来主要是因为我的卡不能使用了几次之后都被拒绝了你能帮我查一下原因吗为什么会被拒付谢谢", "hyp": "您好,我打电话过来主要是因为我的卡不能使用了,几次支付都被拒绝了,您能帮我查一下原因吗?为什么会被拒付?谢谢。", "duration_s": 12.71, "elapsed_s": 0.785, "detected_language": "zh", "language_prob": 0.995}
+{"id": "minds14_zh_0110", "ref": "你好我刚刚在那个一个一个商店里面想用我这个卡但是不知道为什么这个没有办法付款成功这个上面说卡无效拒绝付款请问这个为什么呢", "hyp": "你好,我刚刚在一个商店里面想用我这个卡,但是不知道为什么没有办法付款成功,上面说卡无效拒绝付款,请问为什么呢?", "duration_s": 17.83, "elapsed_s": 0.765, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0111", "ref": "为什么我的付款被拒绝", "hyp": "为什么我的付款被拒绝", "duration_s": 3.33, "elapsed_s": 0.621, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0112", "ref": "您好请问我的付款为什么被拒绝了", "hyp": "您好,请问我的付款为什么被拒绝了?", "duration_s": 5.85, "elapsed_s": 0.681, "detected_language": "zh", "language_prob": 0.88}
+{"id": "minds14_zh_0113", "ref": "我的银行卡无法付款请你帮我查看一下是什么情况谢谢", "hyp": "我的银行卡无法付款 请你帮我查看一下是什么情况 谢谢", "duration_s": 8.82, "elapsed_s": 0.707, "detected_language": "zh", "language_prob": 0.998}
+{"id": "minds14_zh_0114", "ref": "为什么我的卡无效", "hyp": "為什麼我得開無效", "duration_s": 3.84, "elapsed_s": 0.579, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0115", "ref": "我的卡不能用", "hyp": "我的卡不能用", "duration_s": 2.39, "elapsed_s": 0.566, "detected_language": "zh", "language_prob": 0.997}
+{"id": "minds14_zh_0116", "ref": "你想询问一下为什么无法付款", "hyp": "我想去問一下為什麼我無法付款", "duration_s": 6.66, "elapsed_s": 0.631, "detected_language": "zh", "language_prob": 0.98}
+{"id": "minds14_zh_0117", "ref": "不禁使用我的信用卡付款的时候被拒绝为什么我的付款被拒绝那我在购买商品的时候竟然那个那个销售员他使用我太在耍我信用卡时候他说我信用卡无法使用谢谢", "hyp": "我今天使用我的信用卡付款的时候被拒绝 为什么我的付款被拒绝呢 我在购买商品的时候 竟然那个销售员 他使用我在刷我的信用卡的时候 他说我的信用卡无法使用 谢谢", "duration_s": 19.46, "elapsed_s": 1.007, "detected_language": "zh", "language_prob": 0.989}
+{"id": "minds14_zh_0118", "ref": "该卡无效拒绝付款", "hyp": "该卡无效拒绝付款", "duration_s": 5.2, "elapsed_s": 0.609, "detected_language": "zh", "language_prob": 0.994}
+{"id": "minds14_zh_0119", "ref": "我刚才有尝试用户的卡去支付一笔款项但是它显示这个卡现在已经是臭为什么我的付款被拒绝是因为卡被消磁方排除其他原因", "hyp": "我刚才又尝试用我的卡去支付一笔款项 但是它显示这个卡现在已经失销 为什么我的付款会被拒绝 是因为我的卡被销死了 还是什么其他原因", "duration_s": 14.34, "elapsed_s": 0.834, "detected_language": "zh", "language_prob": 0.998}

@@ -1,0 +1,37 @@
+# 语音转写与字幕生成流水线 —— 直接依赖（已固定版本，与当前 .venv 一致）
+# 安装：pip install -r requirements.txt
+
+# --- 语音识别核心 ---
+faster-whisper==1.2.1          # Whisper 的 CTranslate2 高效推理实现
+ctranslate2==4.9.3             # 推理后端（支持 CUDA / CPU int8）
+onnxruntime==1.32.0            # faster-whisper 内置 Silero VAD 所需
+# 注意：PyAV 19.x 移除了 metadata_errors 参数，与 faster-whisper 1.2.1 的 transcribe() 不兼容，
+# 必须固定在 16.x（验证过 16.1.0 可用）
+av==16.1.0
+
+# --- CUDA 运行库（Windows 下 pip 安装，供 CTranslate2 在 GPU 上推理）---
+nvidia-cublas-cu12==12.9.2.10 ; sys_platform == "win32"
+nvidia-cudnn-cu12==9.29.0.40 ; sys_platform == "win32"
+nvidia-cuda-nvrtc-cu12==12.9.86 ; sys_platform == "win32"
+
+# --- Web 层 ---
+fastapi==0.168.1
+uvicorn[standard]==0.58.0
+python-multipart==0.0.34
+streamlit==1.68.0
+
+# --- 可选音频预处理（WebUI 开关，默认关闭）---
+noisereduce==3.0.3             # 谱门限降噪（嘈杂/多人背景），依赖 scipy
+scipy==1.18.1
+demucs==4.1.0                  # 人声分离（歌曲/伴奏），CUDA 不可用时走 CPU
+torch==2.15.0                  # PyPI Windows 轮子为 CPU 版（约 127MB），不占显存
+
+# --- 评测与测试（evaluate/ 与 tests/）---
+pyarrow==26.0.1                # 读取评测集 parquet（AISHELL-1 / LibriSpeech）
+nvidia-ml-py==13.620.70        # pynvml：采样 GPU 峰值显存
+opencc-python-reimplemented==0.1.7  # 繁体→简体（CER 归一化）
+pytest==9.2.0
+
+# --- 工具 ---
+requests==2.34.2               # 调用本机 Ollama 做逐句翻译
+# 翻译引擎复用本机已安装的 Ollama（qwen3:8b），无需额外 Python 依赖

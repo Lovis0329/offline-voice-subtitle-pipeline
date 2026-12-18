@@ -1,0 +1,6 @@
+# 行尾与二进制文件约定（Windows 批处理必须是 CRLF）
+* text=auto
+*.bat text eol=crlf
+*.png binary
+*.wav binary
+*.mp3 binary

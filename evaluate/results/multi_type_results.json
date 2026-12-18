@@ -1,0 +1,407 @@
+{
+  "generated_at": "2026-12-17 21:43:01",
+  "model": "faster-whisper-large-v3-turbo",
+  "environment": {
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_total_mb": 8188,
+    "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "cpu_count": 18,
+    "ram_gb": 15.6,
+    "python": "3.12.9",
+    "faster_whisper": "1.2.1",
+    "ctranslate2": "4.9.3",
+    "os": "Windows-11-10.0.26200-SP0"
+  },
+  "settings": {
+    "beam_size": 5,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "minds_n_per_lang": 120,
+    "ascend_n": 150,
+    "degraded_zh_n": 80,
+    "degraded_en_n": 73,
+    "sample_seed": 42,
+    "degraded_seed": 2026,
+    "model_load_time_s": 4.49
+  },
+  "real_results": [
+    {
+      "dataset": "aishell1_subset",
+      "title": "中文标准朗读（近场干净）",
+      "lang": "zh",
+      "mode": "固定 zh",
+      "n": 200,
+      "audio_duration_s": 1038.9,
+      "transcribe_time_s": 88.4,
+      "rtf": 0.0851,
+      "metric": "CER",
+      "score": 0.0781,
+      "errors": 238,
+      "ref_units": 3049,
+      "unit": "字",
+      "notes": "复用主评测 results.json（同一模型/参数/口径）",
+      "reused": true
+    },
+    {
+      "dataset": "librispeech_dummy",
+      "title": "英文标准朗读（干净）",
+      "lang": "en",
+      "mode": "固定 en",
+      "n": 73,
+      "audio_duration_s": 481.0,
+      "transcribe_time_s": 30.8,
+      "rtf": 0.0641,
+      "metric": "WER",
+      "score": 0.047,
+      "errors": 54,
+      "ref_units": 1150,
+      "unit": "词",
+      "notes": "复用主评测 results.json（同一模型/参数/口径）",
+      "reused": true
+    },
+    {
+      "dataset": "minds14_zh",
+      "title": "中文电话客服口语（8 kHz μ-law 真实电话）",
+      "lang": "zh",
+      "mode": "自动检测",
+      "n": 120,
+      "notes": "真实 8kHz μ-law 电话音频；UI 默认自动检测语言；参考转写偏书面化且常只覆盖通话里的主要意图片段，模型会转写整段内容 → 错误率含标注口径差异",
+      "audio_duration_s": 1090.5,
+      "transcribe_time_s": 83.0,
+      "rtf": 0.0761,
+      "detected_languages": {
+        "zh": 118,
+        "en": 2
+      },
+      "metric": "CER",
+      "score": 0.1593,
+      "errors": 463,
+      "ref_units": 2906,
+      "unit": "字"
+    },
+    {
+      "dataset": "minds14_en",
+      "title": "英文电话客服口语（8 kHz μ-law 真实电话）",
+      "lang": "en",
+      "mode": "自动检测",
+      "n": 120,
+      "notes": "真实 8kHz μ-law 电话音频；UI 默认自动检测语言；参考转写偏书面化且常只覆盖通话里的主要意图片段，模型会转写整段内容 → 错误率含标注口径差异",
+      "audio_duration_s": 1022.0,
+      "transcribe_time_s": 81.4,
+      "rtf": 0.0796,
+      "detected_languages": {
+        "en": 120
+      },
+      "metric": "WER",
+      "score": 0.3175,
+      "errors": 556,
+      "ref_units": 1751,
+      "unit": "词"
+    },
+    {
+      "dataset": "ascend_test",
+      "title": "粤语-英文混合访谈口语（参考文本含口语化转写）",
+      "lang": "yue/en",
+      "mode": "自动检测",
+      "n": 150,
+      "notes": "ASCEND test：粤英混合口语访谈；参考文本为原数据集转写（含“呃”等口语词）；混合文本统一按字符 CER",
+      "audio_duration_s": 536.0,
+      "transcribe_time_s": 95.2,
+      "rtf": 0.1777,
+      "detected_languages": {
+        "zh": 120,
+        "en": 28,
+        "ru": 1,
+        "ja": 1
+      },
+      "metric": "CER",
+      "score": 0.1461,
+      "errors": 473,
+      "ref_units": 3237,
+      "unit": "字",
+      "groups": {
+        "zh": {
+          "n": 56,
+          "metric": "CER",
+          "score": 0.1312,
+          "errors": 87,
+          "ref_units": 663,
+          "unit": "字"
+        },
+        "mixed": {
+          "n": 72,
+          "metric": "CER",
+          "score": 0.1492,
+          "errors": 284,
+          "ref_units": 1903,
+          "unit": "字"
+        },
+        "en": {
+          "n": 22,
+          "metric": "CER",
+          "score": 0.152,
+          "errors": 102,
+          "ref_units": 671,
+          "unit": "字",
+          "wer": 0.2647,
+          "wer_errors": 45,
+          "wer_ref_words": 170
+        }
+      }
+    }
+  ],
+  "degraded_results": [
+    {
+      "lang": "zh",
+      "dataset": "aishell1_subset",
+      "condition": "clean",
+      "label": "干净原声（对照）",
+      "n": 80,
+      "audio_duration_s": 366.8,
+      "transcribe_time_s": 31.5,
+      "rtf": 0.086,
+      "detected_languages": {
+        "zh": 80
+      },
+      "metric": "CER",
+      "score": 0.0531,
+      "errors": 64,
+      "ref_units": 1205,
+      "unit": "字"
+    },
+    {
+      "lang": "en",
+      "dataset": "librispeech_dummy",
+      "condition": "clean",
+      "label": "干净原声（对照）",
+      "n": 73,
+      "audio_duration_s": 481.0,
+      "transcribe_time_s": 28.1,
+      "rtf": 0.0584,
+      "detected_languages": {
+        "en": 73
+      },
+      "metric": "WER",
+      "score": 0.047,
+      "errors": 54,
+      "ref_units": 1150,
+      "unit": "词"
+    },
+    {
+      "lang": "zh",
+      "dataset": "aishell1_subset",
+      "condition": "white_noise_10db",
+      "label": "加性白噪声 SNR 10 dB",
+      "n": 80,
+      "audio_duration_s": 366.8,
+      "transcribe_time_s": 31.4,
+      "rtf": 0.0856,
+      "detected_languages": {
+        "zh": 80
+      },
+      "metric": "CER",
+      "score": 0.0896,
+      "errors": 108,
+      "ref_units": 1205,
+      "unit": "字"
+    },
+    {
+      "lang": "en",
+      "dataset": "librispeech_dummy",
+      "condition": "white_noise_10db",
+      "label": "加性白噪声 SNR 10 dB",
+      "n": 73,
+      "audio_duration_s": 481.0,
+      "transcribe_time_s": 28.8,
+      "rtf": 0.0598,
+      "detected_languages": {
+        "en": 73
+      },
+      "metric": "WER",
+      "score": 0.0809,
+      "errors": 93,
+      "ref_units": 1150,
+      "unit": "词"
+    },
+    {
+      "lang": "zh",
+      "dataset": "aishell1_subset",
+      "condition": "white_noise_0db",
+      "label": "加性白噪声 SNR 0 dB",
+      "n": 80,
+      "audio_duration_s": 366.8,
+      "transcribe_time_s": 39.4,
+      "rtf": 0.1075,
+      "detected_languages": {
+        "zh": 80
+      },
+      "metric": "CER",
+      "score": 0.4,
+      "errors": 482,
+      "ref_units": 1205,
+      "unit": "字"
+    },
+    {
+      "lang": "en",
+      "dataset": "librispeech_dummy",
+      "condition": "white_noise_0db",
+      "label": "加性白噪声 SNR 0 dB",
+      "n": 73,
+      "audio_duration_s": 481.0,
+      "transcribe_time_s": 30.1,
+      "rtf": 0.0625,
+      "detected_languages": {
+        "en": 73
+      },
+      "metric": "WER",
+      "score": 0.2791,
+      "errors": 321,
+      "ref_units": 1150,
+      "unit": "词"
+    },
+    {
+      "lang": "zh",
+      "dataset": "aishell1_subset",
+      "condition": "babble_5db",
+      "label": "多人背景声（babble）SNR 5 dB",
+      "n": 80,
+      "audio_duration_s": 366.8,
+      "transcribe_time_s": 33.3,
+      "rtf": 0.0908,
+      "detected_languages": {
+        "zh": 80
+      },
+      "metric": "CER",
+      "score": 0.1701,
+      "errors": 205,
+      "ref_units": 1205,
+      "unit": "字"
+    },
+    {
+      "lang": "en",
+      "dataset": "librispeech_dummy",
+      "condition": "babble_5db",
+      "label": "多人背景声（babble）SNR 5 dB",
+      "n": 73,
+      "audio_duration_s": 481.0,
+      "transcribe_time_s": 30.6,
+      "rtf": 0.0636,
+      "detected_languages": {
+        "en": 73
+      },
+      "metric": "WER",
+      "score": 0.1513,
+      "errors": 174,
+      "ref_units": 1150,
+      "unit": "词"
+    },
+    {
+      "lang": "zh",
+      "dataset": "aishell1_subset",
+      "condition": "reverb_rt60_0.6",
+      "label": "房间混响（合成 RIR，RT60=0.6 s）",
+      "n": 80,
+      "audio_duration_s": 366.8,
+      "transcribe_time_s": 30.3,
+      "rtf": 0.0827,
+      "detected_languages": {
+        "zh": 80
+      },
+      "metric": "CER",
+      "score": 0.0672,
+      "errors": 81,
+      "ref_units": 1205,
+      "unit": "字"
+    },
+    {
+      "lang": "en",
+      "dataset": "librispeech_dummy",
+      "condition": "reverb_rt60_0.6",
+      "label": "房间混响（合成 RIR，RT60=0.6 s）",
+      "n": 73,
+      "audio_duration_s": 481.0,
+      "transcribe_time_s": 28.0,
+      "rtf": 0.0582,
+      "detected_languages": {
+        "en": 73
+      },
+      "metric": "WER",
+      "score": 0.0426,
+      "errors": 49,
+      "ref_units": 1150,
+      "unit": "词"
+    },
+    {
+      "lang": "zh",
+      "dataset": "aishell1_subset",
+      "condition": "telephone_8k",
+      "label": "电话窄带（300–3400 Hz + 8 kHz 采样往返）",
+      "n": 80,
+      "audio_duration_s": 366.8,
+      "transcribe_time_s": 30.8,
+      "rtf": 0.084,
+      "detected_languages": {
+        "zh": 80
+      },
+      "metric": "CER",
+      "score": 0.0822,
+      "errors": 99,
+      "ref_units": 1205,
+      "unit": "字"
+    },
+    {
+      "lang": "en",
+      "dataset": "librispeech_dummy",
+      "condition": "telephone_8k",
+      "label": "电话窄带（300–3400 Hz + 8 kHz 采样往返）",
+      "n": 73,
+      "audio_duration_s": 481.0,
+      "transcribe_time_s": 29.0,
+      "rtf": 0.0602,
+      "detected_languages": {
+        "en": 73
+      },
+      "metric": "WER",
+      "score": 0.0461,
+      "errors": 53,
+      "ref_units": 1150,
+      "unit": "词"
+    },
+    {
+      "lang": "zh",
+      "dataset": "aishell1_subset",
+      "condition": "bgm_5db",
+      "label": "合成音乐背景（和弦 + 鼓点）SNR 5 dB",
+      "n": 80,
+      "audio_duration_s": 366.8,
+      "transcribe_time_s": 32.0,
+      "rtf": 0.0871,
+      "detected_languages": {
+        "zh": 80
+      },
+      "metric": "CER",
+      "score": 0.0556,
+      "errors": 67,
+      "ref_units": 1205,
+      "unit": "字"
+    },
+    {
+      "lang": "en",
+      "dataset": "librispeech_dummy",
+      "condition": "bgm_5db",
+      "label": "合成音乐背景（和弦 + 鼓点）SNR 5 dB",
+      "n": 73,
+      "audio_duration_s": 481.0,
+      "transcribe_time_s": 30.7,
+      "rtf": 0.0638,
+      "detected_languages": {
+        "en": 73
+      },
+      "metric": "WER",
+      "score": 0.0461,
+      "errors": 53,
+      "ref_units": 1150,
+      "unit": "词"
+    }
+  ]
+}
